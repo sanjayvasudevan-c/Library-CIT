@@ -1,5 +1,9 @@
 # Library Navigator: features and what each one uses
 
+> **Direction change (19 Dec 2026):** the app is moving off Firebase to a local backend and PostgreSQL, keeping this
+> frontend, and will deploy on Vercel. See `MIGRATION-PLAN.md` for the plan, `FEATURE-STATUS.md` for what is built,
+> and `ANTIGRAVITY-PROMPT.md` for the step-by-step brief. The stack table below describes the app before that change.
+
 ## The stack
 
 | Layer | Used |
